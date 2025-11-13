@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Profesional - Cristiano Ronaldo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        /* Menú de navegación */
+        nav {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #667eea;
+            border-radius: 5px;
+        }
+
+        /* Botón volver al inicio */
+        .btn-home {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(45deg, #FF6B6B, #ee5a6f);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .btn-home:hover {
+            transform: scale(1.15) rotate(360deg);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 3em;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .blog-section {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            margin-bottom: 40px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transform: translateY(50px);
+            animation: slideUp 1s ease forwards;
+        }
+
+        .blog-section:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .blog-section:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .blog-section:nth-child(4) {
+            animation-delay: 0.9s;
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .blog-header {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 30px;
+        }
+
+        .blog-content h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 2em;
+        }
+
+        .blog-content .date {
+            color: #999;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .blog-content p {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .read-more-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pagina1.html">Perfil Profesional</a></li>
+            <li><a href="pagina2.html">Galería</a></li>
+            <li><a href="pagina3.html">Blog Profesional</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Botón flotante para volver al inicio -->
+    <a href="index.html" class="btn-home" title="Volver al Inicio">🏠</a>
+
+    <div class="container">
+        <h1>Carrera Profesional de CR7</h1>
+
+        <!-- Sección 1: Real Madrid -->
+        <div class="blog-section">
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=1200&h=300&fit=crop" alt="Real Madrid" class="blog-header">
+            <div class="blog-content">
+                <h2>Real Madrid (2009-2018): La Era Dorada</h2>
+                <p class="date">9 años de gloria | 2009-2018</p>
+                <p>
+                    La etapa de Cristiano Ronaldo en el Real Madrid es considerada una de las más gloriosas en la historia del club merengue. Llegó en 2009 procedente del Manchester United por una cifra récord de 94 millones de euros, convirtiéndose en el fichaje más caro de la historia en ese momento.
+                </p>
+                <p>
+                    Durante sus nueve temporadas en el Santiago Bernabéu, Cristiano marcó 450 goles en 438 partidos, ganando 4 Champions League, 2 Ligas, 2 Copas del Rey, y numerosos trofeos individuales. Se convirtió en el máximo goleador histórico del club y consolidó su legado como uno de los mejores jugadores de todos los tiempos.
+                </p>
+                <p>
+                    Su rivalidad con Lionel Messi durante el Clásico Español elevó el fútbol a niveles nunca antes vistos, atrayendo millones de espectadores en todo el mundo y redefiniendo lo que significa ser un futbolista de élite.
+                </p>
+                <a href="https://www.realmadrid.com" target="_blank" class="read-more-btn">Leer más sobre Real Madrid</a>
+            </div>
+        </div>
+
+        <!-- Sección 2: Manchester United -->
+        <div class="blog-section">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200&h=300&fit=crop" alt="Manchester United" class="blog-header">
+            <div class="blog-content">
+                <h2>Manchester United (2003-2009): El Despertar de una Estrella</h2>
+                <p class="date">6 años de evolución | 2003-2009</p>
+                <p>
+                    Cristiano Ronaldo llegó al Manchester United en 2003 como un joven talento portugués de 18 años procedente del Sporting de Lisboa. Sir Alex Ferguson vio en él un potencial extraordinario y lo convirtió en el heredero del mítico número 7 que anteriormente vistieron leyendas como George Best, Eric Cantona y David Beckham.
+                </p>
+                <p>
+                    En Old Trafford, Cristiano se transformó de un habilidoso extremo en una máquina de goles completa. Ganó 3 Premier Leagues consecutivas, 1 Champions League, 1 Copa de Inglaterra, y su primer Balón de Oro en 2008. Su evolución física y técnica durante estos años sentó las bases de lo que se convertiría en una carrera legendaria.
+                </p>
+                <p>
+                    La temporada 2007-2008 fue especialmente memorable, marcando 42 goles en todas las competiciones y llevando al United a ganar la Premier League y la Champions League, derrotando al Chelsea en Moscú en una dramática tanda de penales.
+                </p>
+                <a href="https://www.manutd.com" target="_blank" class="read-more-btn">Leer más sobre Manchester United</a>
+            </div>
+        </div>
+
+        <!-- Sección 3: Selección Portuguesa -->
+        <div class="blog-section">
+            <img src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?w=1200&h=300&fit=crop" alt="Portugal" class="blog-header">
+            <div class="blog-content">
+                <h2>Selección de Portugal: Orgullo Nacional</h2>
+                <p class="date">Desde 2003 hasta la actualidad | 200+ partidos internacionales</p>
+                <p>
+                    Cristiano Ronaldo ha sido el pilar fundamental de la selección portuguesa durante más de dos décadas. Debutó con la selección absoluta en 2003 y rápidamente se convirtió en su jugador más importante, siendo nombrado capitán en 2008.
+                </p>
+                <p>
+                    El momento cumbre llegó en 2016 cuando Portugal conquistó la Eurocopa en Francia, el primer gran título en la historia de la selección lusa. Aunque Cristiano se lesionó en la final contra Francia, su liderazgo desde el banquillo fue crucial para la victoria. Posteriormente, en 2019, Portugal ganó la UEFA Nations League, añadiendo otro trofeo a su palmarés.
+                </p>
+                <p>
+                    Con más de 200 apariciones y siendo el máximo goleador histórico de selecciones a nivel mundial con más de 130 goles, Cristiano ha llevado a Portugal a participar en múltiples Mundiales y Eurocopas, elevando el nivel del fútbol portugués a estándares sin precedentes.
+                </p>
+                <a href="https://www.fpf.pt" target="_blank" class="read-more-btn">Leer más sobre la Selección Portuguesa</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year"></span> - Derechos de autor: Leila Ruiz</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Observador para animar las secciones al hacer scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('.blog-section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>

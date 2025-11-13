@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristiano Ronaldo - Inicio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        /* Menú de navegación */
+        nav {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #667eea;
+            border-radius: 5px;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        /* Título principal con animación rotativa */
+        .main-title {
+            text-align: center;
+            color: white;
+            font-size: 3em;
+            margin-bottom: 20px;
+            animation: rotateText 8s linear infinite;
+        }
+
+        @keyframes rotateText {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Descripción */
+        .description {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .description h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .description h3 {
+            color: #764ba2;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .description p {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        /* Contenedor de botones */
+        .buttons-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        /* Botón 1: Pulsación */
+        .btn-1 {
+            background: linear-gradient(45deg, #FF6B6B, #ee5a6f);
+            color: white;
+            padding: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* Botón 2: Deslizamiento */
+        .btn-2 {
+            background: linear-gradient(45deg, #4ECDC4, #44a3a0);
+            color: white;
+            padding: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            animation: slideIn 3s ease-in-out infinite;
+        }
+
+        @keyframes slideIn {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(10px); }
+        }
+
+        /* Botón 3: Rebote */
+        .btn-3 {
+            background: linear-gradient(45deg, #95E1D3, #76c7c0);
+            color: white;
+            padding: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Botón 4: Rotación suave */
+        .btn-4 {
+            background: linear-gradient(45deg, #F38181, #d66d6d);
+            color: white;
+            padding: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            animation: rotateBtn 4s linear infinite;
+        }
+
+        @keyframes rotateBtn {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Botón 5: Parpadeo */
+        .btn-5 {
+            background: linear-gradient(45deg, #AA96DA, #9580c4);
+            color: white;
+            padding: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .btn-1:hover, .btn-2:hover, .btn-3:hover, .btn-4:hover, .btn-5:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Título de sección */
+        .section-title {
+            text-align: center;
+            color: white;
+            font-size: 2em;
+            margin: 40px 0 20px 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Caja con ciclo de colores */
+        .color-cycle-box {
+            width: 200px;
+            height: 200px;
+            margin: 40px auto;
+            border-radius: 20px;
+            animation: colorCycle 6s infinite;
+        }
+
+        @keyframes colorCycle {
+            0% { background-color: #FF6B6B; }
+            33% { background-color: #4ECDC4; }
+            66% { background-color: #95E1D3; }
+            100% { background-color: #FF6B6B; }
+        }
+
+        /* Botón cambiante al hacer clic */
+        .change-btn {
+            background-color: #667eea;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            transition: all 0.5s ease;
+        }
+
+        .change-btn:active {
+            background-color: #FF6B6B;
+            transform: scale(1.2);
+        }
+
+        /* Cuadro que cambia de tamaño con hover */
+        .hover-box {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            margin: 20px auto;
+            border-radius: 15px;
+            transition: all 0.4s ease;
+        }
+
+        .hover-box:hover {
+            transform: scale(1.3);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Texto con velocidad variable */
+        .variable-speed-text {
+            text-align: center;
+            color: white;
+            font-size: 2em;
+            margin: 30px 0;
+            animation: moveText 3s ease-in-out infinite;
+        }
+
+        @keyframes moveText {
+            0%, 100% { transform: translateX(-50px); }
+            50% { transform: translateX(50px); }
+        }
+
+        .caption {
+            text-align: center;
+            color: white;
+            margin-top: 10px;
+            font-size: 0.9em;
+        }
+
+        /* Footer */
+        footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pagina1.html">Perfil Profesional</a></li>
+            <li><a href="pagina2.html">Galería</a></li>
+            <li><a href="pagina3.html">Blog Profesional</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="main-title">CR7</h1>
+
+        <div class="description">
+            <h2>Bienvenido al sitio oficial de Cristiano Ronaldo</h2>
+            <p>Explora la vida y carrera de uno de los mejores futbolistas de todos los tiempos. Cristiano Ronaldo dos Santos Aveiro, conocido mundialmente como CR7, ha conquistado los corazones de millones de fanáticos alrededor del mundo con su talento excepcional, dedicación inquebrantable y espíritu competitivo.</p>
+            
+            <h3>¿Qué encontrarás en este sitio?</h3>
+            <p><strong>Perfil Profesional:</strong> Descubre la biografía completa de Cristiano, su trayectoria profesional en una tabla detallada, y enlaces directos a sus redes sociales oficiales.</p>
+            
+            <p><strong>Galería de Imágenes:</strong> Una colección exclusiva de 8 imágenes que capturan los momentos más memorables de su carrera, cada una con animaciones únicas y descripciones especiales.</p>
+            
+            <p><strong>Blog Profesional:</strong> Recorre los pasos más importantes de su carrera, desde sus inicios en el Sporting de Lisboa hasta su actualidad en Al-Nassr, pasando por Manchester United, Real Madrid y Juventus.</p>
+        </div>
+
+        <h2 class="section-title">Navega por las secciones</h2>
+        
+        <div class="buttons-container">
+            <a href="pagina1.html" class="btn-1">
+                <strong>Perfil Profesional</strong><br>
+                Biografía y Carrera
+            </a>
+            
+            <a href="pagina2.html" class="btn-2">
+                <strong>Galería de Imágenes</strong><br>
+                Momentos Memorables
+            </a>
+            
+            <a href="pagina3.html" class="btn-3">
+                <strong>Blog Profesional</strong><br>
+                Historia de su Carrera
+            </a>
+            
+            <a href="pagina1.html#tabla" class="btn-4">
+                <strong>Trayectoria</strong><br>
+                Tabla de Carrera
+            </a>
+            
+            <a href="pagina1.html#redes" class="btn-5">
+                <strong>Redes Sociales</strong><br>
+                Síguelo en Redes
+            </a>
+        </div>
+
+        <h2 class="section-title">Elementos Interactivos CSS</h2>
+        
+        <div class="color-cycle-box"></div>
+        <p class="caption">Caja con ciclo de 3 colores diferentes</p>
+
+        <button class="change-btn" onclick="changeColor(this)">
+            Haz clic para cambiar color y tamaño
+        </button>
+
+        <div class="hover-box"></div>
+        <p class="caption">Pasa el cursor sobre la caja para verla crecer</p>
+
+        <p class="variable-speed-text">¡Cristiano Ronaldo - El GOAT!</p>
+        <p class="caption">Texto con velocidad de animación variable</p>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year"></span> - Derechos de autor: Leila Ruiz</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        function changeColor(btn) {
+            const colors = ['#FF6B6B', '#4ECDC4', '#95E1D3', '#F38181', '#AA96DA', '#667eea'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            btn.style.backgroundColor = randomColor;
+            btn.style.transform = 'scale(1.2)';
+            setTimeout(() => {
+                btn.style.transform = 'scale(1)';
+            }, 300);
+        }
+    </script>
+</body>
+</html>

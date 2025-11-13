@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGINA1 - Perfil Profesional - Cristiano Ronaldo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        /* Menú de navegación */
+        nav {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 20px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #667eea;
+            border-radius: 5px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 3em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Botón volver al inicio */
+        .btn-home {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(45deg, #FF6B6B, #ee5a6f);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .btn-home:hover {
+            transform: scale(1.15) rotate(360deg);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Sección de Biografía */
+        .biography {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .biography h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        .biography p {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Tabla de Carrera */
+        .career-section {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .career-section h2 {
+            color: #667eea;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.1em;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            color: #333;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        /* Sección de Contacto y Redes Sociales */
+        .contact-section {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-section h2 {
+            color: #667eea;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .social-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.2) rotate(360deg);
+        }
+
+        .instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+
+        .instagram:hover {
+            background: linear-gradient(45deg, #bc1888, #cc2366, #dc2743, #e6683c, #f09433);
+        }
+
+        .twitter {
+            background: #1DA1F2;
+        }
+
+        .twitter:hover {
+            background: #0d8bd9;
+        }
+
+        .facebook {
+            background: #4267B2;
+        }
+
+        .facebook:hover {
+            background: #2d4a8a;
+        }
+
+        .youtube {
+            background: #FF0000;
+        }
+
+        .youtube:hover {
+            background: #cc0000;
+        }
+
+        .linkedin {
+            background: #0077B5;
+        }
+
+        .linkedin:hover {
+            background: #005885;
+        }
+
+        /* Botón CV */
+        .cv-button {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .cv-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.2em;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .cv-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pagina1.html">Perfil Profesional</a></li>
+            <li><a href="pagina2.html">Galería</a></li>
+            <li><a href="pagina3.html">Blog Profesional</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Botón flotante para volver al inicio -->
+    <a href="index.html" class="btn-home" title="Volver al Inicio">🏠</a>
+
+    <div class="container">
+        <h1>Perfil Profesional</h1>
+
+        <!-- Biografía -->
+        <div class="biography">
+            <h2>Biografía de Cristiano Ronaldo</h2>
+            <p>
+                <strong>Cristiano Ronaldo dos Santos Aveiro</strong> nació el 5 de febrero de 1985 en Funchal, Madeira, Portugal. Desde muy temprana edad mostró un talento excepcional para el fútbol, comenzando su carrera en el Nacional de Madeira y posteriormente en el Sporting de Lisboa.
+            </p>
+            <p>
+                A los 18 años, en 2003, fichó por el Manchester United donde Sir Alex Ferguson lo transformó en una superestrella mundial. Durante seis temporadas con los Red Devils, ganó tres Premier League, una Champions League y su primer Balón de Oro en 2008.
+            </p>
+            <p>
+                En 2009 se convirtió en el fichaje más caro de la historia al unirse al Real Madrid por 94 millones de euros. Durante nueve temporadas en el Santiago Bernabéu, Cristiano alcanzó el pináculo de su carrera, ganando cuatro Champions League y convirtiéndose en el máximo goleador histórico del club con 450 goles.
+            </p>
+            <p>
+                Posteriormente jugó en la Juventus (2018-2021) y tuvo un segundo paso por el Manchester United (2021-2022). Actualmente milita en el Al-Nassr de Arabia Saudita. Con la selección de Portugal ha conseguido la Eurocopa 2016 y la Nations League 2019, siendo el máximo goleador histórico de selecciones con más de 130 goles.
+            </p>
+            <p>
+                Con cinco Balones de Oro, más de 850 goles oficiales y numerosos récords, Cristiano Ronaldo es considerado uno de los mejores futbolistas de todos los tiempos, reconocido por su ética de trabajo, dedicación y profesionalismo ejemplar.
+            </p>
+        </div>
+
+        <!-- Tabla de Carrera -->
+        <div class="career-section" id="tabla">
+            <h2>Trayectoria Profesional</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Periodo</th>
+                        <th>Club/Selección</th>
+                        <th>Logros Principales</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2003-2009</td>
+                        <td>Manchester United</td>
+                        <td>3 Premier League, 1 Champions League, 1 Balón de Oro</td>
+                    </tr>
+                    <tr>
+                        <td>2009-2018</td>
+                        <td>Real Madrid</td>
+                        <td>4 Champions League, 2 Ligas, 4 Balones de Oro, 450 goles</td>
+                    </tr>
+                    <tr>
+                        <td>2018-2021</td>
+                        <td>Juventus</td>
+                        <td>2 Serie A, 1 Copa Italia, 101 goles en 134 partidos</td>
+                    </tr>
+                    <tr>
+                        <td>2021-2022</td>
+                        <td>Manchester United</td>
+                        <td>Regreso histórico, máximo goleador del equipo</td>
+                    </tr>
+                    <tr>
+                        <td>2023-Presente</td>
+                        <td>Al-Nassr FC</td>
+                        <td>Embajador del fútbol en Arabia Saudita</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Contacto y Redes Sociales -->
+        <div class="contact-section" id="redes">
+            <h2>Conecta con Cristiano Ronaldo</h2>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/cristiano/" target="_blank" class="social-icon instagram" title="Instagram">📷</a>
+                <a href="https://twitter.com/Cristiano" target="_blank" class="social-icon twitter" title="Twitter">🐦</a>
+                <a href="https://www.facebook.com/Cristiano" target="_blank" class="social-icon facebook" title="Facebook">👍</a>
+                <a href="https://www.youtube.com/@cristiano" target="_blank" class="social-icon youtube" title="YouTube">▶️</a>
+                <a href="https://www.linkedin.com" target="_blank" class="social-icon linkedin" title="LinkedIn">💼</a>
+            </div>
+
+            <div class="cv-button">
+                <a href="CV_Cristiano_Ronaldo.pdf" class="cv-btn" download>📄 Descargar Currículum (PDF)</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year"></span> - Derechos de autor: Leila Ruiz</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
